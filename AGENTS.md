@@ -40,6 +40,7 @@ Always run `npm run check` (or `npm run build`) after making code changes.
 ## Engineering & Advisory Standards
 
 - **Proactively recommend best practices:** When the user asks for an approach or implementation, always point out the modern, recommended way (industry standards, framework best practices, security, and maintainability) and warn against outdated, deprecated, or insecure alternatives before proceeding.
+- **Stay vendor-neutral when reading/writing agent files:** Read from and write to standard, vendor-neutral locations (`AGENTS.md`, `docs/knowledge-base.md`, `.agents/skills/`, `.mcp.json`) and standard Markdown/code formats. Do not introduce vendor-specific agent directories, rules, or tool-specific instructions unless explicitly requested.
 
 ## Mandatory Knowledge Base Maintenance
 

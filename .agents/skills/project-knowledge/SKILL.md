@@ -25,4 +25,5 @@ Whenever you add, modify, or remove a feature, component, route, dependency, or 
    - Remove references to deleted files or retired features.
 3. Update `AGENTS.md` only if top-level commands, core stack, or primary directories changed.
 4. Keep descriptions concise and grounded in the actual files you edited or verified.
-5. Commit changes incrementally: group each self-contained, verified change (along with its `docs/knowledge-base.md` update) into its own logical commit rather than bundling unrelated changes together.
+5. Keep all agent documentation, skills, and config vendor-neutral (use `AGENTS.md`, `docs/knowledge-base.md`, `.agents/skills/`, and `.mcp.json`; avoid vendor-specific files or instructions unless requested).
+6. Commit changes incrementally: group each self-contained, verified change (along with its `docs/knowledge-base.md` update) into its own logical commit rather than bundling unrelated changes together.

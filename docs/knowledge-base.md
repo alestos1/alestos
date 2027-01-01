@@ -24,7 +24,7 @@ This document is the living source of truth for `alestos` (`alestos.com`). Read 
 
 - **CI/CD (`.github/workflows/pages.yml`):**
   - Triggers on push to `main` or manual `workflow_dispatch`.
-  - Uses Node.js 24, runs `npm ci` and `npm run build`, and deploys `dist/` to GitHub Pages.
+  - Uses Node.js 24, runs `npm ci` and `npm run build`, and deploys `dist/` to the `github-pages` environment via GitHub's official Actions artifact flow (`actions/configure-pages`, `actions/upload-pages-artifact`, `actions/deploy-pages`)—not a `gh-pages` branch (requires GitHub **Settings -> Pages -> Source: GitHub Actions**).
 - **MCP Configuration:**
   - `.mcp.json` and `.codex/config.toml` register `@sveltejs/mcp` for Svelte 5 documentation and diagnostics.
 

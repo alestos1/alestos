@@ -37,6 +37,10 @@ Always run `npm run check` (or `npm run build`) after making code changes.
 - `.agents/skills/project-knowledge/SKILL.md` — Skill for navigating and maintaining the project knowledge base.
 - `.github/workflows/pages.yml` — GitHub Pages CI/CD workflow.
 
+## Engineering & Advisory Standards
+
+- **Proactively recommend best practices:** When the user asks for an approach or implementation, always point out the modern, recommended way (industry standards, framework best practices, security, and maintainability) and warn against outdated, deprecated, or insecure alternatives before proceeding.
+
 ## Mandatory Knowledge Base Maintenance
 
 Whenever you add, modify, or remove a feature, component, route, build script, or architectural convention:

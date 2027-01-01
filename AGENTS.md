@@ -12,7 +12,7 @@ Vendor-neutral instructions for AI coding agents working in the `alestos` reposi
 
 1. Read `docs/knowledge-base.md` first for the current feature inventory, architecture, conventions, and file map.
 2. Only read the specific source files relevant to your task.
-3. If your environment supports MCP, `@sveltejs/mcp` is configured in `.mcp.json` and `.codex/config.toml` for Svelte 5 documentation and checks.
+3. If your environment supports MCP, `.mcp.json` registers `@sveltejs/mcp` for Svelte 5 documentation and checks. Configure your client to use this registration if needed.
 
 ## Commands
 
